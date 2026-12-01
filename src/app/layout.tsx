@@ -3,7 +3,7 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kareem-mohamed.vercel.app"),
+  metadataBase: new URL("https://kareemm0.github.io"),
   title: "Kareem Mohamed | Mobile Application Developer — Flutter, Android & iOS",
   description:
     "Portfolio of Kareem Mohamed, Mobile Software Engineer with 3 years of experience building and publishing production Flutter, Kotlin/Jetpack Compose, and iOS applications across Egypt and the GCC.",
