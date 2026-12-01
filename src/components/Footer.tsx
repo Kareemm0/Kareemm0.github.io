@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="border-t border-zinc-200/80 bg-white py-10 dark:border-white/[0.08] dark:bg-zinc-950">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
         <div className="flex items-center gap-2.5 text-xs text-zinc-500 dark:text-zinc-400">
-          <span className="flex h-6 w-6 items-center justify-center rounded-md bg-zinc-900 font-mono text-[10px] font-bold text-white dark:bg-white dark:text-zinc-950">
+          <span className="flex h-6 w-6 items-center justify-center rounded-md bg-zinc-900 font-mono text-[10.5px] font-bold text-white dark:bg-white dark:text-zinc-950">
             KM
           </span>
           <span>

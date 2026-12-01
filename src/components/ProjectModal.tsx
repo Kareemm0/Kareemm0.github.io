@@ -148,7 +148,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                   </span>
                 </div>
                 {project.collaboration.isClientProduct && (
-                  <span className="rounded-md border border-zinc-200 bg-white px-2.5 py-1 font-mono text-[11px] text-zinc-600 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-400">
+                  <span className="rounded-md border border-zinc-200 bg-white px-2.5 py-1 font-mono text-[11.5px] text-zinc-600 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-400">
                     Company / Client Product
                   </span>
                 )}
@@ -187,7 +187,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                           <p className="text-xs font-semibold text-zinc-900 dark:text-white">
                             {project.screenshots[screenIndex].label}
                           </p>
-                          <p className="font-mono text-[11px] text-zinc-500">
+                          <p className="font-mono text-[11.5px] text-zinc-500">
                             {screenIndex + 1} / {project.screenshots.length}
                           </p>
                         </div>
@@ -262,7 +262,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                     </div>
                   </div>
 
-                  <div className="mt-6 flex items-center gap-2 rounded-xl border border-zinc-200/70 bg-white/80 p-3 text-[11px] text-zinc-500 dark:border-white/[0.06] dark:bg-white/[0.02] dark:text-zinc-400">
+                  <div className="mt-6 flex items-center gap-2 rounded-xl border border-zinc-200/70 bg-white/80 p-3 text-[11.5px] text-zinc-500 dark:border-white/[0.06] dark:bg-white/[0.02] dark:text-zinc-400">
                     <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-500" />
                     <span>Verified production/capstone architecture from CV</span>
                   </div>

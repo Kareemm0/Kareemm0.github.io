@@ -68,7 +68,7 @@ export function SkillsSection() {
                   <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-200 bg-zinc-50 text-zinc-900 dark:border-white/10 dark:bg-white/[0.05] dark:text-white">
                     <Icon className="h-5 w-5" />
                   </div>
-                  <span className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-[11px] font-medium text-zinc-600 dark:border-white/10 dark:bg-white/[0.04] dark:text-zinc-300">
+                  <span className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-[11.5px] font-medium text-zinc-600 dark:border-white/10 dark:bg-white/[0.04] dark:text-zinc-300">
                     {group.badge}
                   </span>
                 </div>
@@ -97,7 +97,7 @@ export function SkillsSection() {
                           {skill.name}
                         </span>
                         {skill.levelNote && (
-                          <span className="rounded-md border border-amber-500/30 bg-amber-500/10 px-1.5 py-0.5 font-mono text-[10px] font-medium text-amber-700 dark:text-amber-300">
+                          <span className="rounded-md border border-amber-500/30 bg-amber-500/10 px-1.5 py-0.5 font-mono text-[10.5px] font-medium text-amber-700 dark:text-amber-300">
                             {skill.levelNote}
                           </span>
                         )}

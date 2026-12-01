@@ -128,7 +128,7 @@ export function InsightsSection() {
                   <div className="p-6">
                     <div className="flex items-center justify-between gap-2">
                       <span
-                        className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${
+                        className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11.5px] font-semibold ${
                           isVideo
                             ? "border-violet-500/25 bg-violet-500/10 text-violet-700 dark:text-violet-300"
                             : "border-blue-500/25 bg-blue-500/10 text-blue-700 dark:text-blue-300"
@@ -142,13 +142,13 @@ export function InsightsSection() {
                         {isVideo ? "Video / Walkthrough" : "Technical Article"}
                       </span>
 
-                      <span className="inline-flex items-center gap-1 font-mono text-[11px] text-zinc-500 dark:text-zinc-400">
+                      <span className="inline-flex items-center gap-1 font-mono text-[11.5px] text-zinc-500 dark:text-zinc-400">
                         <Clock className="h-3 w-3" />
                         {item.durationOrReadTime}
                       </span>
                     </div>
 
-                    <p className="mt-3 font-mono text-[11px] text-zinc-500 dark:text-zinc-400">
+                    <p className="mt-3 font-mono text-[11.5px] text-zinc-500 dark:text-zinc-400">
                       {item.category} · {item.date}
                     </p>
 
@@ -167,7 +167,7 @@ export function InsightsSection() {
                     {item.tags.slice(0, 3).map((tag) => (
                       <span
                         key={tag}
-                        className="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[10px] text-zinc-700 dark:bg-white/[0.05] dark:text-zinc-300"
+                        className="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[10.5px] text-zinc-700 dark:bg-white/[0.05] dark:text-zinc-300"
                       >
                         {tag}
                       </span>

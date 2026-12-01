@@ -50,7 +50,7 @@ export function TechOrgSection({ onSelectProject }: TechOrgSectionProps) {
               />
               <div>
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex items-center gap-1 rounded-full border border-blue-500/25 bg-blue-500/10 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-blue-700 dark:text-blue-300">
+                  <span className="inline-flex items-center gap-1 rounded-full border border-blue-500/25 bg-blue-500/10 px-2.5 py-0.5 font-mono text-[11.5px] font-semibold text-blue-700 dark:text-blue-300">
                     <Building2 className="h-3 w-3" />
                     Freelance Engineering Collaboration
                   </span>
@@ -200,7 +200,7 @@ export function TechOrgSection({ onSelectProject }: TechOrgSectionProps) {
                     {project.technologies.map((tech) => (
                       <span
                         key={tech}
-                        className="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/[0.05] dark:text-zinc-300"
+                        className="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11.5px] text-zinc-700 dark:bg-white/[0.05] dark:text-zinc-300"
                       >
                         {tech}
                       </span>

@@ -169,7 +169,7 @@ export function HeroSection() {
                       <p className="text-sm font-semibold tracking-tight">{personalInfo.name}</p>
                       <p className="text-xs text-zinc-300">Clean Architecture · BLoC/Cubit · Compose</p>
                     </div>
-                    <span className="rounded-full border border-white/20 bg-black/50 px-2.5 py-1 font-mono text-[11px] backdrop-blur-md">
+                    <span className="rounded-full border border-white/20 bg-black/50 px-2.5 py-1 font-mono text-[11.5px] backdrop-blur-md">
                       EG & GCC
                     </span>
                   </div>
@@ -179,15 +179,15 @@ export function HeroSection() {
                 <div className="mt-3 grid grid-cols-3 divide-x divide-zinc-200/80 rounded-xl bg-zinc-50 py-2.5 text-center dark:divide-white/[0.08] dark:bg-white/[0.03]">
                   <div className="px-2">
                     <p className="font-mono text-xs font-semibold text-zinc-900 dark:text-white">Flutter</p>
-                    <p className="text-[11px] text-zinc-500 dark:text-zinc-400">Primary Stack</p>
+                    <p className="text-[11.5px] text-zinc-500 dark:text-zinc-400">Primary Stack</p>
                   </div>
                   <div className="px-2">
                     <p className="font-mono text-xs font-semibold text-zinc-900 dark:text-white">Kotlin</p>
-                    <p className="text-[11px] text-zinc-500 dark:text-zinc-400">Compose UI</p>
+                    <p className="text-[11.5px] text-zinc-500 dark:text-zinc-400">Compose UI</p>
                   </div>
                   <div className="px-2">
                     <p className="font-mono text-xs font-semibold text-zinc-900 dark:text-white">SwiftUI</p>
-                    <p className="text-[11px] text-zinc-500 dark:text-zinc-400">Growing iOS</p>
+                    <p className="text-[11.5px] text-zinc-500 dark:text-zinc-400">Growing iOS</p>
                   </div>
                 </div>
               </div>

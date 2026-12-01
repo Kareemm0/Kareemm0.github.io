@@ -103,7 +103,7 @@ export function OtherProjectsSection({ onSelectProject }: OtherProjectsSectionPr
                   />
                   <div className="flex items-center gap-2">
                     {project.period && (
-                      <span className="rounded-md border border-zinc-200/80 bg-zinc-50 px-2 py-0.5 font-mono text-[11px] text-zinc-500 dark:border-white/10 dark:bg-white/[0.03] dark:text-zinc-400">
+                      <span className="rounded-md border border-zinc-200/80 bg-zinc-50 px-2 py-0.5 font-mono text-[11.5px] text-zinc-500 dark:border-white/10 dark:bg-white/[0.03] dark:text-zinc-400">
                         {project.period}
                       </span>
                     )}
@@ -114,7 +114,7 @@ export function OtherProjectsSection({ onSelectProject }: OtherProjectsSectionPr
                 </div>
 
                 <div className="mt-4">
-                  <span className="font-mono text-[11px] font-medium text-blue-600 dark:text-blue-400">
+                  <span className="font-mono text-[11.5px] font-medium text-blue-600 dark:text-blue-400">
                     {project.category}
                   </span>
                   <h3 className="mt-1 text-lg font-bold tracking-tight text-zinc-950 group-hover:text-blue-600 dark:text-white dark:group-hover:text-blue-400">
@@ -145,7 +145,7 @@ export function OtherProjectsSection({ onSelectProject }: OtherProjectsSectionPr
                   {project.technologies.slice(0, 5).map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[10px] text-zinc-700 dark:bg-white/[0.05] dark:text-zinc-300"
+                      className="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[10.5px] text-zinc-700 dark:bg-white/[0.05] dark:text-zinc-300"
                     >
                       {tech}
                     </span>

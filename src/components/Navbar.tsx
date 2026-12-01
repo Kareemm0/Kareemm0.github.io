@@ -64,7 +64,7 @@ export function Navbar() {
           </span>
           <span className="flex flex-col leading-tight">
             <span>{personalInfo.name}</span>
-            <span className="text-[11px] font-normal text-zinc-500 dark:text-zinc-400">
+            <span className="text-[11.5px] font-normal text-zinc-500 dark:text-zinc-400">
               Mobile Engineer
             </span>
           </span>

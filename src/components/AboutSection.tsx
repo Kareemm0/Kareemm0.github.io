@@ -100,7 +100,7 @@ export function AboutSection() {
                   <p className="truncate text-xs font-semibold text-zinc-900 group-hover:text-blue-600 dark:text-zinc-100 dark:group-hover:text-blue-400">
                     {exp.company.replace(" (منظمة التقنية)", "")}
                   </p>
-                  <p className="truncate text-[11px] text-zinc-500 dark:text-zinc-400">{exp.category}</p>
+                  <p className="truncate text-[11.5px] text-zinc-500 dark:text-zinc-400">{exp.category}</p>
                 </div>
                 <ExternalLink className="h-3 w-3 shrink-0 text-zinc-400 opacity-0 transition-opacity group-hover:opacity-100" />
               </a>

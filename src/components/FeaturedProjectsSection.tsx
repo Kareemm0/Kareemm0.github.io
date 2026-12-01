@@ -197,7 +197,7 @@ export function FeaturedProjectsSection({ onSelectProject }: FeaturedProjectsSec
                     <p className="truncate text-xs font-semibold text-zinc-900 dark:text-white">
                       {jiran.screenshots[jiranIdx].label}
                     </p>
-                    <p className="font-mono text-[10px] text-zinc-500 dark:text-zinc-400">
+                    <p className="font-mono text-[10.5px] text-zinc-500 dark:text-zinc-400">
                       Screen {jiranIdx + 1} of {jiran.screenshots.length}
                     </p>
                   </div>
@@ -254,7 +254,7 @@ export function FeaturedProjectsSection({ onSelectProject }: FeaturedProjectsSec
                     <p className="truncate text-xs font-semibold text-zinc-900 dark:text-white">
                       {islamy.screenshots[islamyIdx].label}
                     </p>
-                    <p className="font-mono text-[10px] text-zinc-500 dark:text-zinc-400">
+                    <p className="font-mono text-[10.5px] text-zinc-500 dark:text-zinc-400">
                       Screen {islamyIdx + 1} of {islamy.screenshots.length}
                     </p>
                   </div>
@@ -369,7 +369,7 @@ export function FeaturedProjectsSection({ onSelectProject }: FeaturedProjectsSec
                 </button>
                 <div className="min-w-0 text-center">
                   <p className="truncate text-xs font-semibold text-zinc-900 dark:text-white">{movieApp.screenshots[movieAppIdx].label}</p>
-                  <p className="font-mono text-[10px] text-zinc-500 dark:text-zinc-400">Screen {movieAppIdx + 1} of {movieApp.screenshots.length}</p>
+                  <p className="font-mono text-[10.5px] text-zinc-500 dark:text-zinc-400">Screen {movieAppIdx + 1} of {movieApp.screenshots.length}</p>
                 </div>
                 <button
                   type="button"

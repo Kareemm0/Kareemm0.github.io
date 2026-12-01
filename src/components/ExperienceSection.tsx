@@ -117,7 +117,7 @@ export function ExperienceSection({ onSelectProject }: ExperienceSectionProps) {
                             {exp.position}
                           </h3>
                           <span
-                            className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${categoryBadgeStyles[exp.category]}`}
+                            className={`rounded-full border px-2.5 py-0.5 text-[11.5px] font-semibold ${categoryBadgeStyles[exp.category]}`}
                           >
                             {exp.category}
                           </span>
@@ -192,7 +192,7 @@ export function ExperienceSection({ onSelectProject }: ExperienceSectionProps) {
 
                       {relatedProjects.length > 0 && (
                         <div className="mt-4 border-t border-zinc-200/80 pt-3 dark:border-white/[0.08]">
-                          <p className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
+                          <p className="text-[11.5px] font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
                             Related Applications
                           </p>
                           <div className="mt-2 flex flex-wrap gap-1.5">
@@ -218,7 +218,7 @@ export function ExperienceSection({ onSelectProject }: ExperienceSectionProps) {
                     {exp.technologies.map((tech) => (
                       <span
                         key={tech}
-                        className="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/[0.05] dark:text-zinc-300"
+                        className="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11.5px] text-zinc-700 dark:bg-white/[0.05] dark:text-zinc-300"
                       >
                         {tech}
                       </span>
