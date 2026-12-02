@@ -18,10 +18,12 @@ export function FeaturedProjectsSection({ onSelectProject }: FeaturedProjectsSec
   const islamy = projects.find((p) => p.id === "islamy")!;
   const movieApp = projects.find((p) => p.id === "movieapp")!;
   const shahm = projects.find((p) => p.id === "shahm-workshop-manager")!;
+  const twoBe = projects.find((p) => p.id === "two-be")!;
 
   const [jiranIdx, setJiranIdx] = useState(0);
   const [islamyIdx, setIslamyIdx] = useState(0);
   const [movieAppIdx, setMovieAppIdx] = useState(0);
+  const [twoBeIdx, setTwoBeIdx] = useState(0);
 
   return (
     <section
@@ -475,6 +477,131 @@ export function FeaturedProjectsSection({ onSelectProject }: FeaturedProjectsSec
               className="mx-auto w-[245px] cursor-pointer transition-transform duration-300 hover:scale-[1.02] sm:w-[265px] lg:col-span-5"
             >
               <PhoneMockup src={shahm.screenshots[1].src} alt={`${shahm.name} — ${shahm.screenshots[1].label}`} />
+            </div>
+          </div>
+        </motion.article>
+
+        {/* 5. Arabic RTL E-Commerce Showcase: TWO BE */}
+        <motion.article
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.5 }}
+          className="relative mt-10 overflow-hidden rounded-[2rem] border border-zinc-200/90 bg-white p-6 shadow-card-light sm:p-10 dark:border-white/10 dark:bg-zinc-900/75 dark:shadow-card-dark"
+        >
+          <div className="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-[#193A66]/15 blur-[110px] dark:bg-[#193A66]/30" />
+
+          <div className="grid items-center gap-10 lg:grid-cols-12">
+            {/* Left Phone Gallery on Desktop */}
+            <div className="order-2 lg:order-1 lg:col-span-5">
+              <div className="flex flex-col items-center">
+                <div
+                  onClick={() => onSelectProject(twoBe)}
+                  className="w-[245px] cursor-pointer transition-transform duration-300 hover:scale-[1.02] sm:w-[265px]"
+                >
+                  <PhoneMockup
+                    src={twoBe.screenshots[twoBeIdx].src}
+                    alt={`${twoBe.name} — ${twoBe.screenshots[twoBeIdx].label}`}
+                  />
+                </div>
+
+                <div className="mt-5 flex w-full max-w-xs items-center justify-between gap-2 rounded-2xl border border-zinc-200/80 bg-zinc-50/90 px-3 py-2 dark:border-white/10 dark:bg-white/[0.04]">
+                  <button
+                    type="button"
+                    aria-label="Previous Two Be screenshot"
+                    onClick={() =>
+                      setTwoBeIdx((prev) => (prev - 1 + twoBe.screenshots.length) % twoBe.screenshots.length)
+                    }
+                    className="flex h-7 w-7 items-center justify-center rounded-lg hover:bg-zinc-200/70 dark:hover:bg-white/10"
+                  >
+                    <ChevronLeft className="h-4 w-4" />
+                  </button>
+                  <div className="min-w-0 text-center">
+                    <p className="truncate text-xs font-semibold text-zinc-900 dark:text-white">
+                      {twoBe.screenshots[twoBeIdx].label}
+                    </p>
+                    <p className="font-mono text-[10.5px] text-zinc-500 dark:text-zinc-400">
+                      Screen {twoBeIdx + 1} of {twoBe.screenshots.length}
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    aria-label="Next Two Be screenshot"
+                    onClick={() => setTwoBeIdx((prev) => (prev + 1) % twoBe.screenshots.length)}
+                    className="flex h-7 w-7 items-center justify-center rounded-lg hover:bg-zinc-200/70 dark:hover:bg-white/10"
+                  >
+                    <ChevronRight className="h-4 w-4" />
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            {/* Right Details Column */}
+            <div className="order-1 lg:order-2 lg:col-span-7">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="rounded-full border border-[#193A66]/30 bg-[#193A66]/10 px-3 py-1 text-xs font-semibold text-[#193A66] dark:border-blue-400/30 dark:bg-blue-500/10 dark:text-blue-300">
+                  E-Commerce & FinTech Checkout
+                </span>
+                <span className="rounded-full border border-zinc-200 bg-zinc-50 px-3 py-1 font-mono text-xs text-zinc-600 dark:border-white/10 dark:bg-white/[0.04] dark:text-zinc-300">
+                  {twoBe.platformLabel}
+                </span>
+              </div>
+
+              <div className="mt-5 flex items-center gap-4">
+                <AppIconBadge
+                  iconType={twoBe.iconType}
+                  iconImage={twoBe.iconImage}
+                  name={twoBe.name}
+                  size="lg"
+                />
+                <div>
+                  <h3 className="text-2xl font-bold tracking-tight text-zinc-950 sm:text-3xl dark:text-white">
+                    {twoBe.name}
+                  </h3>
+                  <p className="mt-0.5 text-sm font-medium text-zinc-600 dark:text-zinc-400">
+                    {twoBe.tagline}
+                  </p>
+                </div>
+              </div>
+
+              <p className="mt-5 text-sm leading-relaxed text-zinc-600 sm:text-base dark:text-zinc-300">
+                {twoBe.description}
+              </p>
+
+              <div className="mt-6 grid gap-2.5 sm:grid-cols-2">
+                {twoBe.features.map((feature) => (
+                  <div
+                    key={feature}
+                    className="flex items-start gap-2 text-xs leading-relaxed text-zinc-700 dark:text-zinc-300"
+                  >
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#193A66] dark:text-blue-400" />
+                    <span>{feature}</span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-6 flex flex-wrap gap-1.5">
+                {twoBe.technologies.map((technology) => (
+                  <span
+                    key={technology}
+                    className="rounded-lg border border-zinc-200/80 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-700 dark:border-white/10 dark:bg-white/[0.04] dark:text-zinc-300"
+                  >
+                    {technology}
+                  </span>
+                ))}
+              </div>
+
+              <div className="mt-7 flex flex-wrap items-center gap-3 border-t border-zinc-200/80 pt-6 dark:border-white/10">
+                <StoreLinks github={twoBe.links.github} />
+                <button
+                  type="button"
+                  onClick={() => onSelectProject(twoBe)}
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-[#193A66]/30 bg-[#193A66]/10 px-4 py-2 text-xs font-semibold text-[#193A66] transition-colors hover:bg-[#193A66]/20 dark:border-blue-400/30 dark:bg-blue-500/10 dark:text-blue-300 dark:hover:bg-blue-500/20"
+                >
+                  <span>Full Case Study & All Screens</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </button>
+              </div>
             </div>
           </div>
         </motion.article>

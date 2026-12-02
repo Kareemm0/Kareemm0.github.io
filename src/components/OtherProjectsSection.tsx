@@ -28,7 +28,7 @@ export function OtherProjectsSection({ onSelectProject }: OtherProjectsSectionPr
     const base =
       activeFilter === "published"
         ? projects.filter((p) => Boolean(p.links.playStore || p.links.appStore))
-        : projects.filter((p) => !["jiran", "cafista", "islamy", "movieapp", "shahm-workshop-manager"].includes(p.id));
+        : projects.filter((p) => !["jiran", "cafista", "islamy", "movieapp", "shahm-workshop-manager", "two-be"].includes(p.id));
 
     if (activeFilter === "all" || activeFilter === "published") return base;
     if (activeFilter === "kotlin") {
