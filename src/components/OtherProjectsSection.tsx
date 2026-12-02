@@ -12,6 +12,7 @@ const filterOptions = [
   { id: "published", label: "Live on App Stores" },
   { id: "Enterprise & Operations", label: "Enterprise & HR / Parking" },
   { id: "E-Commerce", label: "E-Commerce & Payments" },
+  { id: "Events & Entertainment", label: "Events & Media" },
   { id: "On-Demand & Booking", label: "On-Demand & Booking" },
   { id: "kotlin", label: "Native Kotlin & Compose" },
 ];
@@ -23,12 +24,23 @@ interface OtherProjectsSectionProps {
 export function OtherProjectsSection({ onSelectProject }: OtherProjectsSectionProps) {
   const [activeFilter, setActiveFilter] = useState("all");
 
-  // Projects beyond the 3 screenshot-heavy showcase cards above, OR allow browsing all when filtering "Live on App Stores"
+  // Projects beyond the screenshot-heavy showcase cards above, OR allow browsing all matching apps when filtering
   const additionalProjects = useMemo(() => {
     const base =
       activeFilter === "published"
         ? projects.filter((p) => Boolean(p.links.playStore || p.links.appStore))
-        : projects.filter((p) => !["jiran", "cafista", "islamy", "movieapp", "shahm-workshop-manager", "two-be"].includes(p.id));
+        : projects.filter(
+            (p) =>
+              ![
+                "jiran",
+                "cafista",
+                "islamy",
+                "movieapp",
+                "shahm-workshop-manager",
+                "two-be",
+                "ajylona",
+              ].includes(p.id)
+          );
 
     if (activeFilter === "all" || activeFilter === "published") return base;
     if (activeFilter === "kotlin") {

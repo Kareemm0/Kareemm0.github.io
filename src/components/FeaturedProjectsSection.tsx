@@ -19,11 +19,13 @@ export function FeaturedProjectsSection({ onSelectProject }: FeaturedProjectsSec
   const movieApp = projects.find((p) => p.id === "movieapp")!;
   const shahm = projects.find((p) => p.id === "shahm-workshop-manager")!;
   const twoBe = projects.find((p) => p.id === "two-be")!;
+  const ajyalona = projects.find((p) => p.id === "ajylona")!;
 
   const [jiranIdx, setJiranIdx] = useState(0);
   const [islamyIdx, setIslamyIdx] = useState(0);
   const [movieAppIdx, setMovieAppIdx] = useState(0);
   const [twoBeIdx, setTwoBeIdx] = useState(0);
+  const [ajyalonaIdx, setAjyalonaIdx] = useState(0);
 
   return (
     <section
@@ -601,6 +603,136 @@ export function FeaturedProjectsSection({ onSelectProject }: FeaturedProjectsSec
                   <span>Full Case Study & All Screens</span>
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </button>
+              </div>
+            </div>
+          </div>
+        </motion.article>
+
+        {/* 6. Live Festival & Youth Media Showcase: AJYALONA */}
+        <motion.article
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.5 }}
+          className="relative mt-10 overflow-hidden rounded-[2rem] border border-zinc-200/90 bg-white p-6 shadow-card-light sm:p-10 dark:border-white/10 dark:bg-zinc-900/75 dark:shadow-card-dark"
+        >
+          <div className="pointer-events-none absolute -right-24 -bottom-24 h-80 w-80 rounded-full bg-rose-600/10 blur-[110px] dark:bg-rose-500/15" />
+
+          <div className="grid items-center gap-10 lg:grid-cols-12">
+            {/* Left Details Column */}
+            <div className="lg:col-span-7">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="rounded-full border border-rose-500/30 bg-rose-500/10 px-3 py-1 text-xs font-semibold text-rose-700 dark:text-rose-300">
+                  Events, Tickets & Youth Media
+                </span>
+                <span className="rounded-full border border-zinc-200 bg-zinc-50 px-3 py-1 font-mono text-xs text-zinc-600 dark:border-white/10 dark:bg-white/[0.04] dark:text-zinc-300">
+                  {ajyalona.platformLabel}
+                </span>
+              </div>
+
+              <div className="mt-5 flex items-center gap-4">
+                <AppIconBadge
+                  iconType={ajyalona.iconType}
+                  iconImage={ajyalona.iconImage}
+                  name={ajyalona.name}
+                  size="lg"
+                />
+                <div>
+                  <h3 className="text-2xl font-bold tracking-tight text-zinc-950 sm:text-3xl dark:text-white">
+                    {ajyalona.name}{" "}
+                    <span className="font-normal text-rose-600 dark:text-rose-400">
+                      ({ajyalona.arabicName})
+                    </span>
+                  </h3>
+                  <p className="mt-0.5 text-sm font-medium text-zinc-600 dark:text-zinc-400">
+                    {ajyalona.tagline}
+                  </p>
+                </div>
+              </div>
+
+              <p className="mt-5 text-sm leading-relaxed text-zinc-600 sm:text-base dark:text-zinc-300">
+                {ajyalona.description}
+              </p>
+
+              <div className="mt-6 grid gap-2.5 sm:grid-cols-2">
+                {ajyalona.features.map((feature) => (
+                  <div
+                    key={feature}
+                    className="flex items-start gap-2 text-xs leading-relaxed text-zinc-700 dark:text-zinc-300"
+                  >
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-rose-600 dark:text-rose-400" />
+                    <span>{feature}</span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-6 flex flex-wrap gap-1.5">
+                {ajyalona.technologies.map((technology) => (
+                  <span
+                    key={technology}
+                    className="rounded-lg border border-zinc-200/80 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-700 dark:border-white/10 dark:bg-white/[0.04] dark:text-zinc-300"
+                  >
+                    {technology}
+                  </span>
+                ))}
+              </div>
+
+              <div className="mt-7 flex flex-wrap items-center gap-3 border-t border-zinc-200/80 pt-6 dark:border-white/10">
+                <StoreLinks github={ajyalona.links.github} />
+                <button
+                  type="button"
+                  onClick={() => onSelectProject(ajyalona)}
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-rose-500/30 bg-rose-500/10 px-4 py-2 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-500/20 dark:text-rose-300"
+                >
+                  <span>Full Case Study & All Screens</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </button>
+              </div>
+            </div>
+
+            {/* Right Interactive Phone Gallery */}
+            <div className="lg:col-span-5">
+              <div className="flex flex-col items-center">
+                <div
+                  onClick={() => onSelectProject(ajyalona)}
+                  className="w-[245px] cursor-pointer transition-transform duration-300 hover:scale-[1.02] sm:w-[265px]"
+                >
+                  <PhoneMockup
+                    src={ajyalona.screenshots[ajyalonaIdx].src}
+                    alt={`${ajyalona.name} — ${ajyalona.screenshots[ajyalonaIdx].label}`}
+                  />
+                </div>
+
+                <div className="mt-5 flex w-full max-w-xs items-center justify-between gap-2 rounded-2xl border border-zinc-200/80 bg-zinc-50/90 px-3 py-2 dark:border-white/10 dark:bg-white/[0.04]">
+                  <button
+                    type="button"
+                    aria-label="Previous Ajyalona screenshot"
+                    onClick={() =>
+                      setAjyalonaIdx(
+                        (prev) => (prev - 1 + ajyalona.screenshots.length) % ajyalona.screenshots.length
+                      )
+                    }
+                    className="flex h-7 w-7 items-center justify-center rounded-lg hover:bg-zinc-200/70 dark:hover:bg-white/10"
+                  >
+                    <ChevronLeft className="h-4 w-4" />
+                  </button>
+                  <div className="min-w-0 text-center">
+                    <p className="truncate text-xs font-semibold text-zinc-900 dark:text-white">
+                      {ajyalona.screenshots[ajyalonaIdx].label}
+                    </p>
+                    <p className="font-mono text-[10.5px] text-zinc-500 dark:text-zinc-400">
+                      Screen {ajyalonaIdx + 1} of {ajyalona.screenshots.length}
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    aria-label="Next Ajyalona screenshot"
+                    onClick={() => setAjyalonaIdx((prev) => (prev + 1) % ajyalona.screenshots.length)}
+                    className="flex h-7 w-7 items-center justify-center rounded-lg hover:bg-zinc-200/70 dark:hover:bg-white/10"
+                  >
+                    <ChevronRight className="h-4 w-4" />
+                  </button>
+                </div>
               </div>
             </div>
           </div>
