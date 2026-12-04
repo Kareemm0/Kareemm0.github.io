@@ -262,6 +262,30 @@ export function InsightsSection() {
                 ))}
               </div>
 
+              {activeArticle.references && activeArticle.references.length > 0 && (
+                <div className="mt-8 border-t border-zinc-200/80 pt-5 dark:border-white/10">
+                  <h3 className="text-sm font-bold text-zinc-900 dark:text-white">
+                    References
+                  </h3>
+                  <ul className="mt-3 space-y-2">
+                    {activeArticle.references.map((reference) => (
+                      <li key={reference.url}>
+                        <a
+                          href={reference.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-sm font-medium text-blue-700 underline decoration-blue-500/40 underline-offset-4 hover:text-blue-600 dark:text-blue-300 dark:hover:text-blue-200"
+                        >
+                          <BookOpen className="h-4 w-4 shrink-0" />
+                          {reference.title}
+                          <ExternalLink className="h-3.5 w-3.5 shrink-0" />
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
               <div className="mt-8 flex flex-wrap gap-2 border-t border-zinc-200/80 pt-5 dark:border-white/10">
                 {activeArticle.tags.map((tag) => (
                   <span

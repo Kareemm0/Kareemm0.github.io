@@ -96,6 +96,10 @@ export interface ContentInsightItem {
   thumbnail?: string;
   externalUrl?: string;
   externalLabel?: string;
+  references?: {
+    title: string;
+    url: string;
+  }[];
   articleBody?: {
     heading: string;
     paragraphs: string[];
@@ -1112,6 +1116,16 @@ export const videosAndArticles: ContentInsightItem[] = [
     date: "2026",
     durationOrReadTime: "12 min read",
     tags: ["Geidea", "Pax A920", "Flutter", "Kotlin", "Mada", "PCI-DSS", "ZATCA", "POS"],
+    references: [
+      {
+        title: "Geidea POS App-to-App Integration Guide",
+        url: "/references/geidea/Geidea_POS_AppToApp_Integration_Guide.pdf",
+      },
+      {
+        title: "MDKHL POS Geidea Integration Code Guide",
+        url: "/references/geidea/MDKHL_POS_Geidea_Integration_Code_Guide.pdf",
+      },
+    ],
     articleBody: [
       {
         heading: "The Challenge and Integration Architecture",
